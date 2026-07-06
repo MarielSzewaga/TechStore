@@ -1,0 +1,188 @@
+:root{
+    --primary: #ff89e5;
+    --secondary: #6c757d;
+    --background: pink;
+    --text: #333;
+    --radius: 10px;
+}
+*{
+      text-decoration:none;
+        color: rgb(0, 0, 0);
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family:    "Oswald", sans-serif;
+
+}
+header{
+width: 100%;
+
+}
+.header{
+  background-color: var(--background);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+.logo{
+width: 100px;
+height: 100px;
+display: flex;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+margin-left: 20px;
+}
+
+.usuario{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-right: 20px;
+
+
+}
+.btn-usuario{
+  background-color: var(--primary);
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+/*Main*/
+main{
+    width: 100%;
+}
+.banner{
+  width: 100%;
+  height: 400px;
+  position: relative;
+ 
+}
+ h1{
+  color: var(--text);
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.banner p{
+  color: var(--text);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.img-banner{
+  width: 250px;
+  height: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+}
+.btn-comprar{
+  background-color: var(--primary);
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: absolute;
+  top: 70%;
+  left:50%;
+}
+
+.span{
+  color: var(--text);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 80%;
+  left:50%;
+  transform: translate(-50%, -50%);
+}
+
+.mas-vendidos{
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+img{
+    width: 120px;
+    height: 120px;
+}
+.producto0{
+  width:500px;
+  height: 500px;
+  background-color: var(--background);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.producto1{
+  width: 200px;
+  height: 300px;
+  background-color: var(--background);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.producto2{
+  width: 200px;
+  height: 300px;
+  background-color: var(--background);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.producto3{
+  width: 200px;
+  height: 300px;
+  background-color: var(--background);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.producto4{
+  width: 200px;
+  height: 300px;
+  background-color: var(--background);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.producto5{
+  width: 200px;
+  height: 300px;
+  background-color: var(--background);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
